@@ -1,0 +1,21 @@
+body {
+    margin: 0;
+    background: white;
+}
+
+.bell {
+    position: fixed;
+    top: 20px;
+    right: 60px;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
+.account {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
